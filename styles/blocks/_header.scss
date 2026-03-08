@@ -1,0 +1,38 @@
+.header{
+    background-color: var(--color-lazure);
+    padding: 32px 0 32px;
+
+    &__inner{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &__form{
+        display: flex;
+        gap: 0;
+
+        &-input{
+            height: 35px;
+            width: 216px;
+            border-radius: 20px 0 0 20px;
+            border: none;
+            padding-left: 20px;
+            font-size: 16px;
+        }
+
+        &-input:focus{
+            outline: none;
+        }
+
+        &-btn{
+            width: 74px;
+            height: 35px;
+            border: none;
+            font-size: 14px;
+            color: var(--color-light);
+            background-color: var(--color-search);
+            border-radius: 0 20px 20px 0;
+        }
+    }
+}

@@ -1,0 +1,24 @@
+.about-us{
+    margin-bottom: 97px;
+
+    &__inner{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    &__title{
+        font-family: var(--second-family);
+        font-weight: 600;
+        font-size: 40px;
+        line-height: 1.2;
+        color: var(--color-lazure);
+        margin-bottom: 50px;
+    }
+
+    &__info{
+        display: flex;
+        column-gap: 20px;
+    }
+}

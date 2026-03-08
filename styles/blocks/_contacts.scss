@@ -1,0 +1,30 @@
+.contacts{
+    margin-bottom: 104px;
+    
+    &__title{
+        font-family: var(--second-family);
+        font-weight: 600;
+        font-size: 40px;
+        line-height: 1.2;
+        color: var(--color-lazure);
+        margin-bottom: 50px;
+    }
+
+    &__info{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 20px;
+        line-height: 1.2;
+    }
+
+    &__text{
+        max-width: 555px;
+    }
+
+    &__links{
+        display: flex;
+        flex-direction: column;
+        row-gap: 20px;
+    }
+}

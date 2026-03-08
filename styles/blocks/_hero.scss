@@ -1,0 +1,41 @@
+.hero{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 80px;
+
+    &__inner{
+        text-align: center;
+        color: var(--color-light);
+    }
+
+    &__title{
+        font-weight: 600;
+        font-size: 80px;
+        line-height: 1.18;
+    }
+
+    &__subtitle{
+        margin-top: 20px;
+        font-size: 40px;
+        font-weight: 500;
+        line-height: 1.17;
+        margin-bottom: 50px;
+    }
+
+    &__btn{
+        padding: 14px 77px;
+        background-color: var(--color-hover);
+        border-radius: 30px;
+        font-family: var(--second-family);
+        line-height: 1.22;
+        font-weight: 600;
+        transition: .3s all ease;
+
+        &:hover{
+            background-color: var(--color-light);
+            color: var(--color-hover);
+        }
+    }
+}

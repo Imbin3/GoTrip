@@ -1,0 +1,21 @@
+.footer{
+    background-color: var(--color-lazure);
+    padding: 40px 0 15px;
+
+    & nav{
+        margin: 0;
+    }
+
+    &__inner{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    &__copy{
+        color: var(--color-light);
+        font-size: 14px;
+        line-height: 1.21;
+        margin-top: 59px;
+    }
+}
